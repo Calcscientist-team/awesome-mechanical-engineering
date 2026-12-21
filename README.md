@@ -31,6 +31,7 @@
 - **[ASME (American Society of Mechanical Engineers)](https://www.asme.org/)** - Resources, standards, and journals for mechanical engineers.
 - **[Engineering Toolbox](https://www.engineeringtoolbox.com/)** - Handy tools and references for mechanical engineers.
 - **[Glenino Carbon Geometry Calculator](https://carbon.glenino.com/tube-sheet-calculator)** - Free round-tube and rectangular-sheet volume calculator with mm/in conversion and optional user-density mass estimates.
+- **[CalcScientist](https://calcscientist.com/calculators/)** - Free browser-based engineering calculators for thermal (IAPWS-IF97 steam tables), fluids, HVAC, electrical, and process design, with documented formulas, worked examples, test cases, and printable reports.
 
 ## CAD (Computer-Aided Design)
 
